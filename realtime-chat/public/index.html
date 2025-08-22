@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Realtime Chat</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">💬 Realtime Chat</div>
+
+    <!-- Username section -->
+    <section class="auth card">
+      <h2>Username</h2>
+      <div class="row">
+        <input id="username" type="text" placeholder="Pick a username" maxlength="20" />
+        <button id="set-username">Set</button>
+      </div>
+      <p id="auth-status" class="status"></p>
+    </section>
+
+    <!-- Rooms section -->
+    <section class="rooms card">
+      <h2>Rooms</h2>
+      <div class="row">
+        <input id="new-room" type="text" placeholder="Create room (e.g. general)" maxlength="30" />
+        <button id="create-room">Create</button>
+      </div>
+      <ul id="room-list" class="list"></ul>
+    </section>
+
+    <!-- Users in room -->
+    <section class="users card">
+      <h2>Users in Room</h2>
+      <ul id="user-list" class="list"></ul>
+    </section>
+  </aside>
+
+  <!-- Chat area -->
+  <main class="chat">
+    <header class="chat-header">
+      <div>
+        <div class="room-name" id="current-room">No room selected</div>
+        <div class="room-hint">Create or click a room to join</div>
+      </div>
+    </header>
+
+    <section id="messages" class="messages" aria-live="polite"></section>
+
+    <form id="message-form" class="composer" autocomplete="off">
+      <input id="message-input" type="text" placeholder="Type a message... (Shift+Enter for new line)" />
+      <button id="send-btn" type="submit">Send</button>
+    </form>
+
+    <footer class="help">
+      <span>Formatting: <code>**bold**</code>, <code>*italics*</code>, 
+      <code>[text](https://...)</code>, links auto-detected</span>
+    </footer>
+  </main>
+</div>
+
+<!-- ✅ Load Socket.IO and your client script -->
+<script src="/socket.io/socket.io.js"></script>
+<script src="/script.js"></script>
+</body>
+</html>
