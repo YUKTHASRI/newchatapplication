@@ -1,0 +1,24 @@
+{
+  "name": "chatapplication",
+  "version": "1.0.0",
+  "description": "A realtime chat application built with Node.js, Express, and Socket.IO.\r Users can:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YUKTHASRI/newchatapplication.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/YUKTHASRI/newchatapplication/issues"
+  },
+  "homepage": "https://github.com/YUKTHASRI/newchatapplication#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "socket.io": "^4.8.1"
+  }
+}
