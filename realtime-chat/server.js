@@ -109,8 +109,8 @@ io.on("connection", (socket) => {
 const PORT = process.env.PORT || 3000;
 
 server.listen(PORT, () => {
-  //console.log(`💬 Chat server running at http://localhost:${PORT}`);
-  console.log("Chat server running at: http://localhost:" + PORT);
+  console.log(`💬 Chat server running at http://localhost:${PORT}`);
+  //console.log("Chat server running at: http://localhost:" + PORT);
 
 });
 
